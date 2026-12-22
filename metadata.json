@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Media",
+  "description": "Smart Tools. Better Work. Toko produk digital praktis untuk individu, pelajar, UMKM, dan profesional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
